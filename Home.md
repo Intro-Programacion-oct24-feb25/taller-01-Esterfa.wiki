@@ -15,6 +15,8 @@ Seleccionamos carpeta y ponemos nombre a nuestro proyecto.
 
 ## 3. Tres
 Escribimos texto {system.out.printin Hola mundo
+![image](https://github.com/user-attachments/assets/f80fc1a0-97e3-43b1-b032-a4eb0884bf3a)
+
 
 ## 4. cuatro
 
