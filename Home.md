@@ -5,17 +5,18 @@ Los pasos para crear un proyecto en Netbans es el siguiente:
 
 
 ## 1. Uno
-Entramos en canvas seleccionamos el link para inicial la descarga del programa.
-
-## 2. Dos
-Una vez descargado java procedemos a descragar Apache NetBeans.
-
-## 3. Tres
 Vamos a file, new proyect.
 ![image](https://github.com/user-attachments/assets/d8648a2b-113f-44f6-984b-62380e19a4ae)
 
-## 4. cuatro
+
+## 2. Dos
 Seleccionamos carpeta y ponemos nombre a nuestro proyecto.
+![image](https://github.com/user-attachments/assets/188849bc-c1c2-4416-a7dd-8a408b3fffc3)
+
+## 3. Tres
+Escribimos texto {system.out.printin Hola mundo
+
+## 4. cuatro
+
 
 ## 5. Cinco
-Escribimos texto {system.out.printin Hola mundo
