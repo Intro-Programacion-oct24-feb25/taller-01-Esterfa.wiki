@@ -22,4 +22,4 @@ Escribimos texto Hola mundo
 Hacemos doble click en nuestro proyecto y seleccionamos run file
 ![image](https://github.com/user-attachments/assets/bd8c4136-7a72-480e-a2f5-0579e3963026)
 
-## 5. Cinco
+
