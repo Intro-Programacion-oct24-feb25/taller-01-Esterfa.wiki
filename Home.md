@@ -12,6 +12,7 @@ Una vez descargado java procedemos a descragar Apache NetBeans.
 
 ## 3. Tres
 Vamos a file, new proyect.
+![image](https://github.com/user-attachments/assets/d8648a2b-113f-44f6-984b-62380e19a4ae)
 
 ## 4. cuatro
 Seleccionamos carpeta y ponemos nombre a nuestro proyecto.
